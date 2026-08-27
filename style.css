@@ -358,18 +358,6 @@ body {
   color: #18181b;
 }
 
-.project-link {
-  color: #4b6bfb;
-  font-size: 13.5px;
-  font-weight: 500;
-  text-decoration: underline;
-  width: fit-content;
-  transition: color 0.2s ease;
-}
-
-.project-link:hover {
-  color: #3b50cf;
-}
 
 .project-desc {
   color: #64748b;
